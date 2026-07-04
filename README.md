@@ -1,86 +1,33 @@
 # 🌐 Oasis Infobyte Web Development Internship (OIBSIP)
 
-This repository contains all the projects completed during my **Web Development Internship** at **Oasis Infobyte**.
+Welcome to my **Oasis Infobyte Web Development Internship** repository.
 
-## 👨‍💻 Intern Details
-
-- **Name:** Shaksham Raj
-- **Domain:** Web Development
-- **Internship:** Oasis Infobyte (OIBSIP)
+This repository contains all the projects completed during my internship using **HTML, CSS, JavaScript, Git, and GitHub**.
 
 ---
 
-# 📂 Projects
+## 👨‍💻 Intern Information
 
-## 🔹 Task 1 – Portfolio Website
-
-A responsive personal portfolio website built using HTML, CSS, and JavaScript.
-
-### Features
-
-- Responsive Design
-- Smooth Scrolling
-- About Section
-- Skills Section
-- Projects Section
-- Contact Section
-
-**Repository**
-
-https://github.com/ShakshamRaj/portfolio
-
-**Live Demo**
-
-https://shakshamraj.github.io/portfolio/
+| Details | Information |
+|---------|-------------|
+| **Name** | Shaksham Raj |
+| **Domain** | Web Development |
+| **Organization** | Oasis Infobyte |
+| **Internship Program** | OIBSIP |
 
 ---
 
-## 🔹 Task 2 – AI Landing Page
+# 📂 Internship Projects
 
-A modern AI business landing page built using HTML, CSS, and JavaScript.
-
-### Features
-
-- Responsive Layout
-- Hero Section
-- Features Section
-- About Section
-- Contact Form
-- Smooth Navigation
-
-**Repository**
-
-https://github.com/ShakshamRaj/ai-landing-page
-
-**Live Demo**
-
-https://shakshamraj.github.io/ai-landing-page/
+| Task | Project | Live Demo | Repository |
+|------|---------|-----------|------------|
+| Task 1 | Portfolio Website | https://shakshamraj.github.io/portfolio/ | https://github.com/ShakshamRaj/portfolio |
+| Task 2 | AI Landing Page | https://shakshamraj.github.io/ai-landing-page/ | https://github.com/ShakshamRaj/ai-landing-page |
+| Task 3 | Temperature Converter | https://shakshamraj.github.io/temperature-converter/ | https://github.com/ShakshamRaj/temperature-converter |
 
 ---
 
-## 🔹 Task 3 – Temperature Converter
-
-A responsive temperature converter supporting Celsius, Fahrenheit and Kelvin.
-
-### Features
-
-- Celsius Conversion
-- Fahrenheit Conversion
-- Kelvin Conversion
-- Copy Result Button
-- Responsive Design
-
-**Repository**
-
-https://github.com/ShakshamRaj/temperature-converter
-
-**Live Demo**
-
-https://shakshamraj.github.io/temperature-converter/
-
----
-
-# 🛠 Technologies Used
+# 💻 Technologies Used
 
 - HTML5
 - CSS3
@@ -91,19 +38,59 @@ https://shakshamraj.github.io/temperature-converter/
 
 ---
 
-# 📌 Internship Outcome
+# 📌 Project Highlights
 
-Through this internship, I improved my skills in:
+## 🌟 Portfolio Website
+
+- Responsive Design
+- About Section
+- Skills Section
+- Projects Section
+- Contact Section
+- Smooth Scrolling
+
+---
+
+## 🤖 AI Landing Page
+
+- Modern Responsive Layout
+- Hero Section
+- Features Section
+- About Section
+- Contact Form
+- Mobile Friendly Design
+
+---
+
+## 🌡 Temperature Converter
+
+- Celsius Conversion
+- Fahrenheit Conversion
+- Kelvin Conversion
+- Instant Result
+- Copy Result Button
+- Responsive Design
+
+---
+
+# 🎯 Internship Learning
+
+During this internship I enhanced my skills in:
 
 - Responsive Web Design
 - HTML & CSS
 - JavaScript
 - Git & GitHub
+- GitHub Pages Deployment
 - UI Design
-- Project Deployment
+- Problem Solving
 
 ---
 
-## ⭐ Thank You
+# 🙏 Acknowledgement
 
-Thanks to **Oasis Infobyte** for providing this learning opportunity.
+I sincerely thank **Oasis Infobyte** for providing this internship opportunity and helping me strengthen my web development skills.
+
+---
+
+⭐ If you like these projects, feel free to explore the repositories.
